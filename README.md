@@ -1,10 +1,16 @@
 # Hairline Analyzer
 
+**Live: https://hairline-analyzer.vercel.app**
+
 A browser tool that measures how a plucked lace-front hairline actually reads, and says what
 to change and — just as importantly — when to stop.
 
 Everything runs on the device. The photo is never uploaded, and after load the page makes no
-network requests at all.
+network requests at all. First load pulls about 32MB of models and then caches them, so it is
+slow once and instant afterwards — that download is the price of the models running on your
+phone instead of on a server.
+
+To run it locally instead:
 
 ```bash
 npm install
