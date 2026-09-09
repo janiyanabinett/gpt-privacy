@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+# Vendored MediaPipe binaries (~55MB) — fetched by `npm run setup`, not committed.
+public/models/
+public/wasm/
+
+# Smoke-test screenshot
+smoke.png

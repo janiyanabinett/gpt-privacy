@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0b0d12"/>
+  <!-- A hairline that ramps from sparse to solid, which is what the tool measures. -->
+  <g stroke="#26e0a3" stroke-width="1.6" stroke-linecap="round">
+    <path d="M5 21h22" opacity="0.95"/>
+    <path d="M7 17.5h18" opacity="0.6"/>
+    <path d="M9 14h14" opacity="0.35"/>
+    <path d="M12 10.5h8" opacity="0.18"/>
+  </g>
+</svg>
